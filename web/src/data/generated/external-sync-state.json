@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T03:10:50.655Z",
+  "generatedAt": "2026-12-05T10:41:22.584Z",
   "gsc": {
     "enabled": true,
     "status": "success",
     "configured": true,
     "property": "https://cryptorebate.app/",
     "authMode": "service-account",
-    "lastSyncAt": "2026-12-04T03:10:50.506Z",
+    "lastSyncAt": "2026-12-05T10:41:22.461Z",
     "rowsFetched": 0,
     "signalsWritten": 0,
     "sitemapSubmitStatus": "failed",
